@@ -11,11 +11,11 @@ It talks to you in your own language.
 Inside Claude Code, one command at a time:
 
 ```
-/plugin marketplace add emanuelecondorelli/keel
+/plugin marketplace add emanuele-condorelli/keel
 ```
 
 ```
-/plugin install keel@emanuelecondorelli
+/plugin install keel@emanuele-condorelli
 ```
 
 Start a new session and say what you want to build, or run `/keel:keel`.

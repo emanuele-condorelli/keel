@@ -2,8 +2,8 @@
   "name": "keel",
   "version": "1.0.0",
   "description": "Take a project from idea to delivery with one state file: approved plan, one slice at a time, done only with evidence.",
-  "author": { "name": "Emanuele Condorelli", "url": "https://github.com/emanuelecondorelli" },
-  "repository": "https://github.com/emanuelecondorelli/keel",
+  "author": { "name": "Emanuele Condorelli", "url": "https://github.com/emanuele-condorelli" },
+  "repository": "https://github.com/emanuele-condorelli/keel",
   "license": "MIT",
   "keywords": ["project-management", "planning", "skills", "workflow"]
 }
