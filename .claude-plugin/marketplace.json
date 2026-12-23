@@ -1,0 +1,12 @@
+{
+  "name": "emanuelecondorelli",
+  "description": "Claude Code plugins by Emanuele Condorelli.",
+  "owner": { "name": "Emanuele Condorelli" },
+  "plugins": [
+    {
+      "name": "keel",
+      "source": "./",
+      "description": "Take a project from idea to delivery with one state file: approved plan, one slice at a time, done only with evidence."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "description": "When a session starts, resumes or is cleared in a folder with a keel PROJECT.md, remind Claude to read it first.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/project-file-notice.mjs"],
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
